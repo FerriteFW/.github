@@ -30,6 +30,12 @@ Free for noncommercial use, under the [PolyForm Noncommercial License 1.0.0](htt
 - [GitHub issues](https://github.com/FerriteFW/ferrite/issues) for bugs.
 - [ferritefw.dev](https://ferritefw.dev)
 
+## Support
+
+We don't expect donations, and Ferrite stays free either way. If you want to buy a coffee anyway, thank you: it goes towards test radios and bench gear.
+
+<a href="https://buymeacoffee.com/infamy"><img src="https://raw.githubusercontent.com/FerriteFW/.github/main/profile/bmc-button.png" width="218" alt="Buy me a coffee"></a>
+
 ## Link to us
 
 [![Ferrite](https://raw.githubusercontent.com/FerriteFW/.github/main/profile/ferrite-88x31.gif)](https://ferritefw.dev)
